@@ -1,0 +1,159 @@
+/* Global Base Styles */
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif; /* Using a modern font */
+  
+  /* Blue Gradient Background */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Utility class for centering */
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px; /* Add padding for mobile view */
+  box-sizing: border-box;
+}
+
+/* Base Container Style */
+.signin-container {
+  width: 100%;
+  max-width: 420px; /* Slightly wider for better desktop presentation */
+  padding: 40px;
+  background-color: #fff;
+  border-radius: 12px;
+  /* Enhanced, smoother shadow */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15), 0 0 5px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+/* --- Headers and Text --- */
+.signin-header {
+  font-size: 28px;
+  font-weight: 700; /* Bold */
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.signin-intro-text {
+  font-size: 16px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+
+/* --- Form Structure --- */
+.signin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Space between form groups */
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px; /* Slightly more rounded */
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-input:focus {
+  border-color: #667eea;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2); /* Light blue focus ring */
+}
+
+/* --- Submit Button --- */
+.submit-button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  /* Matching the body gradient for a cohesive look */
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(118, 75, 162, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-top: 10px;
+}
+
+.submit-button:hover {
+  background: linear-gradient(90deg, #764ba2 0%, #667eea 100%); /* Slight color shift on hover */
+  transform: translateY(-1px);
+  box-shadow: 0 6px 12px rgba(118, 75, 162, 0.5);
+}
+
+/* --- Navigation & Links --- */
+
+.forgot-password-group {
+  text-align: right;
+  margin-top: -8px; 
+  margin-bottom: 5px; 
+}
+
+.forgot-password-link {
+  font-size: 14px;
+  color: #667eea;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.forgot-password-link:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+/* Used on ForgotPasswordPage */
+.back-to-signin-link {
+  display: block;
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14px;
+  color: #667eea;
+  text-decoration: none;
+}
+
+.back-to-signin-link:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+/* --- Message Styles --- */
+.message {
+  text-align: center;
+  font-size: 14px;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.message.success {
+  color: #0f5132;
+  background-color: #d1e7dd;
+  border: 1px solid #badbcc;
+}
+
+.message.error {
+  color: #842029;
+  background-color: #f8d7da;
+  border: 1px solid #f5c2c7;
+}

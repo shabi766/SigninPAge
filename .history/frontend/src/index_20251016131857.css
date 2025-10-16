@@ -1,0 +1,117 @@
+/* --- Global Base Styles --- */
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif; /* Using Inter for a modern look */
+  /* Blue Gradient Background */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Utility class for centering */
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px; /* Add padding for mobile view */
+}
+
+/* Base Container Style */
+.signin-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 40px; /* Increased padding */
+  background-color: #ffffff;
+  border-radius: 12px; /* Smoother rounded corners */
+  /* Modern, subtle box shadow */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out;
+}
+
+.signin-container:hover {
+  transform: translateY(-2px); /* Slight lift on hover */
+}
+
+/* --- Sign-In Page Styles --- */
+
+.signin-header {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  letter-spacing: -0.5px;
+}
+
+.signin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px; /* Slightly more rounded inputs */
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-input:focus {
+  border-color: #667eea; /* Focus matches gradient color */
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.4);
+}
+
+.submit-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  /* Button Gradient */
+  background-image: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(118, 75, 162, 0.4); /* Shadow for depth */
+  transition: all 0.3s ease;
+  margin-top: 15px;
+}
+
+.submit-button:hover {
+  background-image: linear-gradient(45deg, #764ba2 0%, #667eea 100%);
+  box-shadow: 0 6px 15px rgba(118, 75, 162, 0.6);
+  transform: translateY(-1px);
+}
+
+/* Message Styles */
+.message {
+  text-align: center;
+  font-size: 14px;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.message.success {
+  color: #0c432d;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+}
+
+.message.error {
+  color: #721c24;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+}
